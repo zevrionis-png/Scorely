@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Scorely | JAMB and WAEC Past Questions and Answers PDF</title>
+<meta name="description" content="Discounted JAMB and WAEC past questions and answers in PDF, with explanations of hard questions and free samples. Pay on Selar and download instantly.">
+<style>
+:root{
+  --green:#0E5A3C; --deep:#0A3D28; --gold:#F2B705; --paper:#FAFBF7; --ink:#17251E;
+  --mist:#E3ECE5; --coral:#E4572E; --blue:#1E5AA8; --plum:#6B2D5C; --line:#D3DFD6;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.55;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);line-height:1.15;font-weight:700}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:8px}
+.sub{color:#4B5E54;max-width:60ch;margin-bottom:28px}
+section{padding:64px 0}
+
+/* buttons */
+.btn{display:inline-block;font:600 1rem var(--sans);padding:12px 20px;border-radius:10px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:var(--gold);color:#2B2100}
+.btn-green{background:var(--green);color:#fff}
+.btn-line{border-color:var(--green);color:var(--green);background:transparent}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(250,251,247,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:var(--serif);font-size:1.5rem;font-weight:700;color:var(--green);text-decoration:none}
+.logo span{color:var(--gold)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:.95rem}
+nav ul a{text-decoration:none}
+@media(max-width:720px){nav ul{display:none}}
+
+/* hero + book */
+.stage{background:linear-gradient(180deg,var(--mist),var(--paper));padding:40px 0 56px;overflow:hidden}
+.stage .wrap{display:grid;justify-items:center;gap:22px}
+.book{position:relative;width:min(760px,100%);height:440px;perspective:2200px;transform:translateX(-25%);transition:transform 1.5s cubic-bezier(.6,.05,.2,1) .2s}
+.book.open{transform:none}
+.page{position:absolute;top:0;right:0;width:50%;height:100%;background:#fff;border-radius:4px 12px 12px 4px;padding:38px 34px;display:flex;flex-direction:column;justify-content:center;gap:16px;
+  box-shadow:0 24px 40px -18px rgba(10,61,40,.45),6px 0 0 -1px #f1f4ef,10px 0 0 -2px #e2e8e0}
+.page h1{font-size:clamp(1.6rem,3.2vw,2.35rem)}
+.page p{color:#41554A;font-size:1.02rem}
+.page .row{display:flex;gap:10px;flex-wrap:wrap}
+.cover{position:absolute;top:0;right:0;width:50%;height:100%;transform-origin:left center;transform-style:preserve-3d;z-index:3;transition:transform 1.5s cubic-bezier(.6,.05,.2,1) .2s}
+.book.open .cover{transform:rotateY(-180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.front{background:linear-gradient(135deg,var(--green),var(--deep));border-radius:4px 12px 12px 4px;display:grid;place-items:center;text-align:center;color:var(--gold);box-shadow:0 24px 40px -18px rgba(10,61,40,.6)}
+.front::before{content:"";position:absolute;inset:16px;border:2px solid var(--gold);border-radius:6px;opacity:.75}
+.front::after{content:"";position:absolute;left:0;top:0;bottom:0;width:14px;background:rgba(0,0,0,.22)}
+.front b{display:block;font:700 clamp(2.2rem,5vw,3.4rem)/1 var(--serif)}
+.front small{display:block;margin-top:12px;color:#F6E7B0;font-size:.95rem;padding:0 36px}
+.back{transform:rotateY(180deg);background:#fff;border-radius:12px 4px 4px 12px;padding:38px 34px;box-shadow:0 24px 40px -18px rgba(10,61,40,.45);
+  background-image:repeating-linear-gradient(transparent 0 31px,#E9EFEA 31px 32px);background-position:0 30px}
+.back h3{font-size:1.25rem;margin-bottom:12px;background:#fff;display:inline-block;padding-right:8px}
+.back ul{list-style:none;display:grid;gap:0}
+.back li{height:32px;line-height:32px;font-size:.98rem}
+.back li b{color:var(--green)}
+.replay{background:none;border:0;color:var(--green);font:600 .9rem var(--sans);text-decoration:underline;cursor:pointer}
+@media(max-width:720px){
+  .book{width:min(340px,90vw);height:480px;transform:none}
+  .page{width:100%;padding:30px 24px}
+  .cover{width:100%}
+  .back{display:none}
+}
+
+/* trust strip */
+.trust{padding:0;margin-top:-8px}
+.trust .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:.95rem}
+.trust b{display:block;font-family:var(--serif);font-size:1.05rem;color:var(--green)}
+
+/* shop */
+.tools{display:grid;gap:12px;margin-bottom:22px}
+.tabs,.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.tab,.chip{white-space:nowrap;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;font:600 .92rem var(--sans);cursor:pointer;color:var(--ink)}
+.tab[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.chip[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#2B2100}
+.search{width:100%;max-width:380px;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;font:1rem var(--sans);background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.thumb{height:150px;display:grid;place-items:center;position:relative;color:#fff;text-align:center;padding:14px;background:var(--green)}
+.thumb.waec{background:var(--blue)} .thumb.ebook{background:var(--plum)} .thumb.bundle{background:linear-gradient(135deg,var(--deep),var(--green))}
+.thumb::before{content:"";position:absolute;left:18px;top:14px;bottom:14px;width:6px;background:rgba(0,0,0,.25);border-radius:3px}
+.thumb span{font:700 1.2rem/1.2 var(--serif);max-width:12ch}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px}
+.thumb.has-img::before{display:none}
+.thumb.has-img span{visibility:hidden}
+.thumb em{position:absolute;right:10px;top:10px;font:600 .75rem var(--sans);font-style:normal;background:var(--gold);color:#2B2100;padding:3px 9px;border-radius:999px}
+.save{position:absolute;left:12px;bottom:10px;background:var(--coral);color:#fff;font:700 .78rem var(--sans);padding:3px 9px;border-radius:6px}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.info h3{font-size:1.05rem}
+.meta{font-size:.85rem;color:#5A6D62}
+.price{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.price b{font-size:1.3rem;color:var(--green)}
+.price s{color:#8A998F;font-size:.95rem}
+.acts{display:grid;grid-template-columns:1fr auto;gap:8px}
+.acts .btn{padding:10px 12px;font-size:.92rem;text-align:center}
+.empty{padding:40px;text-align:center;color:#5A6D62}
+
+/* bundles */
+.bundles{background:var(--deep);color:#fff}
+.bundles .sub{color:#C5D8CC}
+.bundles .card{border-color:transparent;color:var(--ink)}
+
+/* explanations */
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media(max-width:800px){.explain{grid-template-columns:1fr}}
+.worked{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px}
+.worked h3{font-size:1.1rem;margin-bottom:8px}
+.worked ol{margin:12px 0 0 20px;display:grid;gap:6px}
+.worked .ans{margin-top:14px;background:var(--mist);border-radius:8px;padding:10px 12px;font-weight:600}
+.pill-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pill-list a{text-decoration:none;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;font-size:.92rem;font-weight:600}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#2B2100;font:700 1rem var(--serif);margin-bottom:10px}
+.step h3{font-size:1.05rem;margin-bottom:4px}
+
+/* faq */
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:#41554A}
+
+footer{background:var(--deep);color:#C5D8CC;padding:36px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer .logo{color:#fff}
+
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25D366;color:#073B1C;font:700 .95rem var(--sans);padding:12px 18px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+
+dialog{border:0;border-radius:16px;padding:0;width:min(520px,92vw);margin:auto}
+dialog::backdrop{background:rgba(10,30,20,.6)}
+.dlg{padding:22px;display:grid;gap:14px}
+.sheet{aspect-ratio:3/4;max-height:52vh;margin-inline:auto;background:repeating-linear-gradient(#fff 0 27px,#EAF0EB 27px 28px);border:1px solid var(--line);border-radius:6px;display:grid;place-items:center;text-align:center;color:#5A6D62;padding:20px;overflow:hidden}
+.sheet img{width:100%;height:100%;object-fit:contain}
+
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Score<span>ly</span></a>
+    <ul>
+      <li><a href="#shop">Shop</a></li>
+      <li><a href="#bundles">Bundles</a></li>
+      <li><a href="#explained">Explanations</a></li>
+      <li><a href="#samples">Free samples</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn btn-green" href="#shop">Shop now</a>
+  </div>
+</nav>
+
+<header class="stage" id="top">
+  <div class="wrap">
+    <div class="book" id="book">
+      <div class="page">
+        <h1>Past questions and answers, with the hard ones explained.</h1>
+        <p>JAMB and WAEC PDFs at discounted prices. Pick your subject, pay on Selar, and download straight away.</p>
+        <div class="row">
+          <a class="btn btn-gold" href="#shop">Browse PDFs</a>
+          <a class="btn btn-line" href="#samples">Get a free sample</a>
+        </div>
+      </div>
+      <div class="cover">
+        <div class="face front"><div><b>Scorely</b><small>Past questions, answers and explanations</small></div></div>
+        <div class="face back">
+          <h3>Inside this book</h3>
+          <ul>
+            <li><b>JAMB</b> English, Maths, Physics, Chemistry</li>
+            <li><b>WAEC</b> Biology, Government, Economics</li>
+            <li><b>Bundles</b> All subjects, UTME combos</li>
+            <li><b>Ebooks</b> Study plans and guides</li>
+            <li><b>Samples</b> Free pages for every subject</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <button class="replay" id="replay" type="button">Close and reopen the book</button>
+  </div>
+</header>
+
+<section class="trust">
+  <div class="wrap">
+    <div><b>Pay on Selar</b>Secure checkout, then instant download.</div>
+    <div><b>Free samples</b>Check the quality before you buy.</div>
+    <div><b>Explained answers</b>Hard questions worked out step by step.</div>
+    <div><b>WhatsApp support</b>Get help if your download fails.</div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <h2>Shop</h2>
+    <p class="sub">Every button opens the product on Selar, where you pay and download.</p>
+    <div class="tools">
+      <div class="tabs" id="tabs"></div>
+      <div class="chips" id="chips"></div>
+      <input class="search" id="search" type="search" placeholder="Search a subject or title" aria-label="Search products">
+    </div>
+    <div class="grid" id="grid"><p class="empty">Loading products...</p></div>
+  </div>
+</section>
+
+<section class="bundles" id="bundles">
+  <div class="wrap">
+    <h2>Bundles</h2>
+    <p class="sub">Buy more in one pack and save more.</p>
+    <div class="grid" id="bundleGrid"></div>
+  </div>
+</section>
+
+<section id="explained">
+  <div class="wrap explain">
+    <div>
+      <h2>Hard answers, explained</h2>
+      <p class="sub">Most sellers send answers only. Scorely PDFs show how to reach the answer, so you can solve similar questions yourself on exam day.</p>
+      <div class="pill-list">
+        <a href="#shop">Physics</a><a href="#shop">Mathematics</a><a href="#shop">Chemistry</a><a href="#shop">Biology</a><a href="#shop">Economics</a>
+      </div>
+    </div>
+    <div class="worked">
+      <h3>Worked example: Physics</h3>
+      <p>A car starts from rest and accelerates at 2 m/s² for 5 s. How far does it travel?</p>
+      <ol>
+        <li>Start from rest, so u = 0.</li>
+        <li>Use s = ut + ½at².</li>
+        <li>s = 0 + ½ × 2 × 5² = 25.</li>
+      </ol>
+      <div class="ans">Answer: 25 m</div>
+    </div>
+  </div>
+</section>
+
+<section id="samples" style="background:var(--mist)">
+  <div class="wrap">
+    <h2>Free samples</h2>
+    <p class="sub">Download a few pages for each subject. Put your sample files in a <code>samples</code> folder next to this page.</p>
+    <div class="pill-list" id="sampleList"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <p class="sub">Three steps, and no account needed on this site.</p>
+    <div class="steps">
+      <div class="step"><h3>Pick your PDF</h3><p>Choose a subject, a bundle or an ebook.</p></div>
+      <div class="step"><h3>Pay on Selar</h3><p>Tap Buy on Selar and pay with card or transfer.</p></div>
+      <div class="step"><h3>Download</h3><p>Selar sends the file to your email. You can download it again from your Selar library.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>Questions</h2>
+    <br>
+    <details><summary>How do I get my PDF after paying?</summary><p>Selar shows a download link right after payment and also emails it to you. Check your spam folder if it is missing.</p></details>
+    <details><summary>Can I download it again later?</summary><p>Yes. Log in to Selar with the email you used to pay and open your library.</p></details>
+    <details><summary>Do the PDFs cover WAEC as well as JAMB?</summary><p>Yes. Choose JAMB or WAEC with the filters in the shop.</p></details>
+    <details><summary>Something went wrong. Who do I contact?</summary><p>Tap the WhatsApp button and send your payment email. We will fix it.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><a class="logo" href="#top">Scorely</a><p>JAMB and WAEC past questions, answers and ebooks.</p></div>
+    <div><p>Payments are handled by Selar.</p><p>&copy; <span id="yr"></span> Scorely</p></div>
+  </div>
+</footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<dialog id="dlg">
+  <div class="dlg">
+    <h3 id="dTitle"></h3>
+    <div class="sheet" id="dSheet"></div>
+    <p class="meta" id="dMeta"></p>
+    <div class="acts">
+      <a class="btn btn-gold" id="dBuy" target="_blank" rel="noopener">Buy on Selar</a>
+      <button class="btn btn-line" id="dClose" type="button">Close</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+(function(){
+/* book opening */
+const book = document.getElementById("book");
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function openBook(){ book.classList.add("open"); }
+if(reduce) openBook(); else setTimeout(openBook, 600);
+document.getElementById("replay").addEventListener("click", ()=>{
+  book.classList.remove("open");
+  setTimeout(openBook, reduce ? 0 : 900);
+});
+})();
+</script>
+<script src="firebase-config.js"></script>
+<script src="products.js"></script>
+<script type="module">
+import {initializeApp} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import {getFirestore, doc, getDoc} from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+/* Products live in Firestore (catalog/main).
+   If Firebase is not set up or cannot be reached, products.js is used instead. */
+let catalog = window.SCORELY || {store:"",whatsapp:"",currency:"\u20A6",products:[]};
+const cfg = window.FIREBASE_CONFIG;
+if(cfg && cfg.apiKey && !String(cfg.apiKey).startsWith("PASTE")){
+  try{
+    const db = getFirestore(initializeApp(cfg));
+    const snap = await Promise.race([
+      getDoc(doc(db,"catalog","main")),
+      new Promise((_,rej)=>setTimeout(()=>rej(new Error("timeout")),6000))
+    ]);
+    if(snap.exists() && Array.isArray(snap.data().products)) catalog = snap.data();
+  }catch(err){ console.warn("Using products.js fallback:", err.message); }
+}
+const SELAR_STORE = catalog.store||"", WHATSAPP = catalog.whatsapp||"", CURRENCY = catalog.currency||"\u20A6";
+const products = Array.isArray(catalog.products) ? catalog.products : [];
+const subjects = [...new Set(products.filter(p=>p.type==="exam").map(p=>p.subject))];
+const esc = s => String(s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ===== helpers ===== */
+const $ = id => document.getElementById(id);
+const money = n => CURRENCY + n.toLocaleString();
+const state = {tab:"exam", chip:"All", q:""};
+const tabs = [["exam","Exam prep"],["bundle","Bundles"],["ebook","Ebooks"]];
+
+function cardHTML(p){
+  const off = p.old>p.price ? Math.round((1 - p.price/p.old)*100) : 0;
+  const cls = p.type==="bundle" ? "bundle" : p.type==="ebook" ? "ebook" : p.exam.toLowerCase();
+  const tag = p.exam || (p.type==="ebook" ? "Ebook" : "");
+  return `<article class="card">
+    <div class="thumb ${cls}${p.image?" has-img":""}">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy" onerror="this.remove();this.parentNode.classList.remove('has-img')">`:""}<span>${esc(p.subject)}</span>${tag?`<em>${esc(tag)}</em>`:""}${off?`<b class="save">Save ${off}%</b>`:""}</div>
+    <div class="info">
+      <h3>${esc(p.title)}</h3>
+      <p class="meta">${esc(p.pages)}</p>
+      <div class="price"><b>${money(p.price)}</b>${off?`<s>${money(p.old)}</s>`:""}</div>
+      <div class="acts">
+        <a class="btn btn-gold" href="${esc(p.link)}" target="_blank" rel="noopener">Buy on Selar</a>
+        <button class="btn btn-line" type="button" data-prev="${p.id}">Preview</button>
+      </div>
+    </div></article>`;
+}
+
+function renderTabs(){
+  $("tabs").innerHTML = tabs.map(([k,l])=>`<button class="tab" aria-pressed="${state.tab===k}" data-tab="${k}" type="button">${l}</button>`).join("");
+  const list = products.filter(p=>p.type===state.tab);
+  const opts = ["All", ...new Set(list.map(p=> state.tab==="exam" ? p.exam : p.subject))];
+  $("chips").innerHTML = opts.length>2 || state.tab==="exam"
+    ? opts.map(o=>`<button class="chip" aria-pressed="${state.chip===o}" data-chip="${o}" type="button">${o}</button>`).join("")
+    : "";
+  if(state.tab==="exam"){
+    const subs = ["All subjects", ...subjects];
+    $("chips").innerHTML += subs.map(o=>`<button class="chip" aria-pressed="${state.sub===o||(!state.sub&&o==="All subjects")}" data-sub="${o}" type="button">${o}</button>`).join("");
+  }
+}
+function renderGrid(){
+  let list = products.filter(p=>p.type===state.tab);
+  if(state.tab==="exam"){
+    if(state.chip!=="All") list = list.filter(p=>p.exam===state.chip);
+    if(state.sub && state.sub!=="All subjects") list = list.filter(p=>p.subject===state.sub);
+  } else if(state.chip!=="All") list = list.filter(p=>p.subject===state.chip);
+  const q = state.q.trim().toLowerCase();
+  if(q) list = list.filter(p=>(p.title+" "+p.subject).toLowerCase().includes(q));
+  $("grid").innerHTML = list.length ? list.map(cardHTML).join("") : `<p class="empty">Nothing matches. Try another subject or clear the search.</p>`;
+}
+function render(){ renderTabs(); renderGrid(); }
+
+document.addEventListener("click", e=>{
+  const t = e.target.closest("[data-tab],[data-chip],[data-sub],[data-prev]");
+  if(!t) return;
+  if(t.dataset.tab){ state.tab=t.dataset.tab; state.chip="All"; state.sub=null; render(); }
+  else if(t.dataset.chip){ state.chip=t.dataset.chip; render(); }
+  else if(t.dataset.sub){ state.sub=t.dataset.sub; render(); }
+  else if(t.dataset.prev){ openPreview(products.find(p=>p.id===t.dataset.prev)); }
+});
+$("search").addEventListener("input", e=>{ state.q=e.target.value; renderGrid(); });
+
+/* bundles */
+$("bundleGrid").innerHTML = products.filter(p=>p.type==="bundle").map(cardHTML).join("");
+
+/* samples */
+$("sampleList").innerHTML = subjects.map(s=>`<a href="samples/${esc(s.toLowerCase())}.pdf" download>${esc(s)} sample</a>`).join("");
+
+/* preview dialog */
+const dlg = $("dlg");
+function openPreview(p){
+  $("dTitle").textContent = p.title;
+  $("dMeta").textContent = `${money(p.price)}${p.old>p.price?` instead of ${money(p.old)}`:""}. The full PDF is delivered by Selar after payment.`;
+  $("dBuy").href = p.link;
+  const sheet = $("dSheet");
+  sheet.innerHTML = "";
+  const img = new Image();
+  img.alt = `Sample page from ${p.title}`;
+  img.onload = ()=>{ sheet.innerHTML=""; sheet.appendChild(img); };
+  let tried = false;
+  img.onerror = ()=>{ if(p.image && !tried){ tried = true; img.src = p.image; } else { sheet.textContent = "Add a sample page image for this product to the previews folder."; } };
+  img.src = `previews/${p.id}-1.jpg`;
+  sheet.textContent = "Loading preview";
+  dlg.showModal();
+}
+$("dClose").onclick = ()=>dlg.close();
+dlg.addEventListener("click", e=>{ if(e.target===dlg) dlg.close(); });
+
+/* whatsapp + year */
+$("wa").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Hello Scorely, I need help with my order.")}`;
+$("yr").textContent = new Date().getFullYear();
+
+render();
+</script>
+</body>
+</html>
